@@ -1,0 +1,281 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a, #2563eb);
+  color: white;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.navbar h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.navbar h2 svg {
+  color: #facc15;
+}
+
+.navbar span {
+  font-size: 14px;
+  color: #dbeafe;
+}
+
+.container {
+  width: 90%;
+  max-width: 850px;
+  margin: 70px auto;
+  text-align: center;
+  flex: 1;
+}
+
+.container > h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.container > p {
+  color: #dbeafe;
+  margin-bottom: 35px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: white;
+  border-radius: 15px;
+  margin-bottom: 35px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  color: #64748b;
+}
+
+.search-box > svg {
+  margin-left: 10px;
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  padding: 10px;
+  min-width: 0;
+  color: #1e293b;
+}
+
+.search-box button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 13px 22px;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.weather-card {
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.2);
+  backdrop-filter: blur(20px);
+  border-radius: 25px;
+  padding: 35px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  animation: appear 0.5s ease;
+}
+
+.weather-card h2 {
+  font-size: 26px;
+}
+
+.temperature {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 25px 0;
+}
+
+.temperature svg {
+  color: #facc15;
+}
+
+.temperature h1 {
+  font-size: 65px;
+  font-weight: 700;
+}
+
+.weather-card > h3 {
+  text-transform: capitalize;
+  color: #dbeafe;
+  margin-bottom: 30px;
+}
+
+.weather-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.weather-details div {
+  background: rgba(255,255,255,0.12);
+  padding: 22px 10px;
+  border-radius: 15px;
+}
+
+.weather-details svg {
+  width: 28px;
+  height: 28px;
+  color: #93c5fd;
+  margin-bottom: 10px;
+}
+
+.weather-details p {
+  font-size: 13px;
+  color: #dbeafe;
+  margin-bottom: 8px;
+}
+
+.weather-details strong {
+  font-size: 17px;
+}
+
+.welcome {
+  padding: 55px 20px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+.welcome svg {
+  color: #93c5fd;
+  margin-bottom: 20px;
+}
+
+.welcome h2 {
+  margin-bottom: 12px;
+}
+
+.welcome p {
+  color: #dbeafe;
+  font-size: 14px;
+}
+
+.error {
+  color: #fecaca;
+  background: rgba(220,38,38,0.2);
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 22px;
+  background: rgba(0,0,0,0.15);
+  color: #bfdbfe;
+  font-size: 13px;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 18px 5%;
+  }
+
+  .navbar h2 {
+    font-size: 19px;
+  }
+
+  .navbar span {
+    font-size: 11px;
+  }
+
+  .container {
+    margin: 45px auto;
+  }
+
+  .container > h1 {
+    font-size: 29px;
+  }
+
+  .search-box {
+    gap: 5px;
+  }
+
+  .search-box button {
+    padding: 12px;
+  }
+
+  .weather-card {
+    padding: 22px 12px;
+  }
+
+  .temperature h1 {
+    font-size: 48px;
+  }
+
+  .weather-details {
+    gap: 7px;
+  }
+
+  .weather-details div {
+    padding: 15px 5px;
+  }
+
+  .weather-details p {
+    font-size: 11px;
+  }
+
+  .weather-details strong {
+    font-size: 14px;
+  }
+}
